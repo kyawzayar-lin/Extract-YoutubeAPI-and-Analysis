@@ -1,6 +1,6 @@
 # YouTube Channel Analysis
 
-A Python tool to analyze YouTube channel statistics and video performance metrics using the YouTube Data API.
+Python data analysis project to analyze YouTube channel statistics and video performance metrics using the YouTube API v3.
 
 ## Features
 
